@@ -1,0 +1,18 @@
+$ flutter test
+00:00 +0: loading /tmp/m15111/device_features/test/app_test.dart
+00:00 +0: /tmp/m15111/device_features/test/app_test.dart: the home screen lists every device feature
+00:00 +1: /tmp/m15111/device_features/test/app_test.dart: the device info screen shows the model and the OS version
+00:00 +2: /tmp/m15111/device_features/test/app_test.dart: picking images fills the gallery list
+00:01 +3: /tmp/m15111/device_features/test/app_test.dart: the profile opens only when the fingerprint succeeds
+00:01 +4: /tmp/m15111/device_features/test/app_test.dart: a refused fingerprint keeps the profile closed
+00:01 +5: /tmp/m15111/device_features/test/app_test.dart: a device without an enrolled fingerprint says so
+00:01 +6: /tmp/m15111/device_features/test/app_test.dart: recording reveals the play button and playback reports it
+00:01 +7: loading /tmp/m15111/device_features/test/screenshots_test.dart
+00:02 +7: /tmp/m15111/device_features/test/screenshots_test.dart: (setUpAll)
+00:02 +7: /tmp/m15111/device_features/test/screenshots_test.dart: capture the home screen
+00:03 +8: /tmp/m15111/device_features/test/screenshots_test.dart: capture the device info screen
+00:03 +9: /tmp/m15111/device_features/test/screenshots_test.dart: capture the gallery after picking images
+00:03 +10: /tmp/m15111/device_features/test/screenshots_test.dart: capture the profile page
+00:03 +11: /tmp/m15111/device_features/test/screenshots_test.dart: capture the audio screen with a recording
+00:04 +12: /tmp/m15111/device_features/test/screenshots_test.dart: (tearDownAll)
+00:04 +12: All tests passed!

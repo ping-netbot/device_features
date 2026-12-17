@@ -1,0 +1,3 @@
+$ flutter analyze
+Analyzing device_features...                                    
+No issues found! (ran in 1.5s)
